@@ -1,0 +1,13 @@
+# Simulation outputs & temporary artifacts
+*.raw
+*.op.raw
+*.fft
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.log
+*.lck
+*.swp
+__pycache__/
+obj_dir/
