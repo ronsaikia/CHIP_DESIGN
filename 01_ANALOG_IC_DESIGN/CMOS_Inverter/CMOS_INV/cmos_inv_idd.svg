@@ -1,0 +1,101 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="100%" height="100%" viewBox="0 0 1024 768"
+  style="fill: none; font-family: Helvetica;
+ font: Helvetica;
+">
+
+<!-- Creator: NGspice -->
+
+<rect x="0" y="0" width="1024" height="768" fill="black" stroke="none"/>
+<text stroke="none" fill="white" font-size="16" x="358" y="752">
+time
+</text>
+<text stroke="none" fill="white" font-size="16" x="10" y="16">
+tran1: ** sch_path: /foss/designs/01_analog_ic_design/cmos_inverter/cmos_inv/cmos_inv.sch
+</text>
+<path stroke="white" d="M60 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="45" y="728">
+0.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M173 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="158" y="728">
+2.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M286 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="271" y="728">
+4.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M399 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="384" y="728">
+6.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M512 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="497" y="728">
+8.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M625 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="605" y="728">
+10.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M738 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="718" y="728">
+12.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M851 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="831" y="728">
+14.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M964 704l0 -637"/>
+<text stroke="none" fill="white" font-size="16" x="944" y="728">
+16.0
+</text>
+<text stroke="none" fill="white" font-size="16" x="614" y="752">
+ns
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 704l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="8" y="712">
+-10.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 613l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="18" y="621">
+-5.0
+</text>
+<path stroke="white" d="M60 522l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="28" y="530">
+0.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 431l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="28" y="439">
+5.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 340l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="18" y="348">
+10.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 249l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="18" y="257">
+15.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 158l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="18" y="166">
+20.0
+</text>
+<path stroke="white" stroke-dasharray="1,2" d="M60 67l904 0"/>
+<text stroke="none" fill="white" font-size="16" x="18" y="75">
+25.0
+</text>
+<text stroke="none" fill="white" font-size="16" x="10" y="32">
+uA
+</text>
+<path stroke="red" d="M452 23l45 0"/>
+<text stroke="none" fill="white" font-size="16" x="507" y="32">
+idd
+</text>
+<path stroke="red" d="M60 522l57 0M117 568l0 -46M117 568l1 9 2 -4 5 2 6 -1 5 -18 6 -260 6 -143 5 493 6 -256 6 297 4 -285 4 276 1 -151 1 -9 2 8 4 -8 6 8 6 -7 5 6 6 -6 6 6 5 -6 6 6 6 -6 5 6 6 -6 6 5 5 -4 6 4 6 -4 5 4 6 -4 6 4 5 -4 6 4 5 -4 6 4"/>
+<path stroke="red" d="M300 524l6 -4 5 4 6 -4 6 4 5 -4 6 3 6 -2 5 2 6 -2 6 2 5 -2 6 2 6 -2 5 2 6 -2 6 2 5 -2 6 2 5 -2 6 2 6 -2 5 2 6 -2 6 2 5 -2 6 2 4 -2 5 2 0 -22 1 1 2 -1 5 1 6 -7 5 -49 6 -180 6 -151 5 200 6 208 6 -86 4 44 4 -12 1 36 1 21 2 -6"/>
+<path stroke="red" d="M516 520l4 3 6 -2 6 2 5 -1 144 0 1 46 1 9 2 -4 5 2 6 -1 5 -18 6 -260 6 -143 5 493 6 -256 6 297 4 -285 4 276 1 -151 1 -9 2 8 4 -8 6 8 6 -7 5 6 6 -6 6 6 5 -6 6 6 6 -6 5 6 6 -6 6 5 5 -4 6 4 6 -4 5 4 6 -4 6 4 5 -4 6 4 5 -4 6 4"/>
+<path stroke="red" d="M865 524l6 -4 5 4 6 -4 6 4 5 -4 6 3 6 -2 5 2 6 -2 6 2 5 -2 6 2 6 -2 5 2 6 -2 6 2 5 -2 3 1"/>
+</svg>
