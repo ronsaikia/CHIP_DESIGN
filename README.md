@@ -1,5 +1,3 @@
-cd ~/CHIP_DESIGN
-cat << 'EOF' > README.md
 # CHIP_DESIGN
 
 Open-source analog, mixed-signal, and digital VLSI design workspace built around the SkyWater `sky130A` (130 nm) PDK.
@@ -51,4 +49,4 @@ CHIP_DESIGN/
 
 **Chiranjib Saikia** (`ronsaikia`)  
 B.Tech Electrical Engineering, Assam Engineering College
-EOF
+
