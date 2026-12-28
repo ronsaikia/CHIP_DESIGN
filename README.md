@@ -32,7 +32,19 @@ CHIP_DESIGN/
 * **Part 1 — Single-NMOS (`nfet_01v8`) Characterization (Completed)**
   * Schematic: `nmos_iv.sch`
   * Output plot: `nmos_iv.svg`
-  * Operating-point parameter extraction covering $V_{th}$, $g_m$, $r_o$, and $f_T$.
+  * Device & bias: `W = 1 µm`, `L = 0.15 µm`, `nf = 1`, `tt` corner, $V_{GS} = 1.0\text{ V}$, $V_{DS} = 0.98\text{ V}$
+
+| Metric | Symbol | Extracted Value | Notes |
+| :--- | :--- | :--- | :--- |
+| Threshold Voltage | $V_{th}$ | `0.771 V` | Ngspice `show` |
+| Drain Current | $I_D$ | `64.53 µA` | At bias point |
+| Transconductance | $g_m$ | `372.6 µS` | Small-signal |
+| Output Conductance | $g_{ds}$ | `23.8 µS` | Small-signal |
+| Output Resistance | $r_o$ | `42.0 kΩ` | $1 / g_{ds}$ |
+| Intrinsic Gain | $g_m r_o$ | `15.7 V/V` | Derived ($g_m / g_{ds}$) |
+| Total Gate Capacitance | $C_{gg}$ | `1.29 fF` | Ngspice `show` |
+| Transit Frequency | $f_T$ | `~46.0 GHz` | $g_m / (2\pi C_{gg})$ |
+
 * **Part 2 — CMOS Inverter (In Progress)**
   * Target schematic: `cmos_inv.sch`
   * Planned analysis: DC voltage transfer characteristic (VTC), switching threshold ($V_M$), noise margins ($NM_H$, $NM_L$), peak gain, and shoot-through supply current.
@@ -49,4 +61,3 @@ CHIP_DESIGN/
 
 **Chiranjib Saikia** (`ronsaikia`)  
 B.Tech Electrical Engineering, Assam Engineering College
-
