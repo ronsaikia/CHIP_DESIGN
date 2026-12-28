@@ -11,3 +11,7 @@
 *.swp
 __pycache__/
 obj_dir/
+
+# Local setup verification & archives
+smoke_test/
+08_DOCUMENTATION/setup_archive/
