@@ -15,3 +15,6 @@ obj_dir/
 # Local setup verification & archives
 smoke_test/
 08_DOCUMENTATION/setup_archive/
+
+# Container shell helper backup
+.eda_bashrc_backup

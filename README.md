@@ -21,8 +21,14 @@ CHIP_DESIGN/
 ├── README.md
 └── 01_ANALOG_IC_DESIGN/
     └── CMOS_Inverter/
-        ├── nmos_iv.sch
-        └── nmos_iv.svg
+        ├── NMOS_IV/
+        │   ├── nmos_iv.sch
+        │   └── nmos_iv.svg
+        └── CMOS_INV/
+            ├── cmos_inv.sch
+            ├── cmos_inv_tran.svg
+            ├── cmos_inv_idd.svg
+            └── README.md
 ```
 
 ## Projects
@@ -30,8 +36,8 @@ CHIP_DESIGN/
 ### 01 — Analog IC Design: CMOS Inverter (`01_ANALOG_IC_DESIGN/CMOS_Inverter/`)
 
 * **Part 1 — Single-NMOS (`nfet_01v8`) Characterization (Completed)**
-  * Schematic: `nmos_iv.sch`
-  * Output plot: `nmos_iv.svg`
+  * Schematic: `NMOS_IV/nmos_iv.sch`
+  * Output plot: `NMOS_IV/nmos_iv.svg`
   * Device & bias: `W = 1 µm`, `L = 0.15 µm`, `nf = 1`, `tt` corner, $V_{GS} = 1.0\text{ V}$, $V_{DS} = 0.98\text{ V}$
 
 | Metric | Symbol | Extracted Value | Notes |
@@ -49,7 +55,7 @@ CHIP_DESIGN/
   * Target schematic: `cmos_inv.sch`
   * Planned analysis: DC voltage transfer characteristic (VTC), switching threshold ($V_M$), noise margins ($NM_H$, $NM_L$), peak gain, and shoot-through supply current.
 
-![sky130A NMOS I-V Characterization](01_ANALOG_IC_DESIGN/CMOS_Inverter/nmos_iv.svg)
+![sky130A NMOS I-V Characterization](01_ANALOG_IC_DESIGN/CMOS_Inverter/NMOS_IV/nmos_iv.svg)
 
 ## Workflow
 
